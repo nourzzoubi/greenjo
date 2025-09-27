@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <!--website responsive on mobile-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Project name-->
+  <title>GreenJo</title>
+  <!--Icon Project // Logo designed using AI-->
+  <link rel="icon" href="assets/images/ChatGPT Image Sep 25, 2025, 11_51_23 AM.png" />
+  <!--An external secondary CSS file-->
+  <link rel="stylesheet" href="styles/secondaryStyle.css">
+  <!--font Awesome Library-->
+  <link rel="stylesheet" href="styles/all.min.css">
+<!-- Main external CSS file to style-->
+<link rel="stylesheet" href="styles/styles_statisics.css" />
+<!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+ <!-- Navbar -->
+<header>
+<nav class="navbar">
+  <div class="logo"><img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" class="logo-img"><span>GreenJo</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="statistics.html" class="current-page">Statistics</a></li>
+    <li><a href="irrigation.html">Irrigation</a></li>
+    <li><a href="crops.html">Crops</a></li>
+    <li><a href="plants.html">Plants</a></li>
+    <li><a href="vf.html">Vertical Farming</a></li>
+    <li><a href="pd.html">Plant Diseases</a></li>
+  </ul>
+  <div class="burger"><div></div><div></div><div></div></div>
+</nav>
+</header>
+
+<div class="container">
+<h1>Agricultural Statistics</h1>
+
+<div class="table-section">
+<h2>Tree Details</h2>
+<table class="fancy-table">
+<thead><tr><th>Crop</th><th>Area</th><th>Total Trees</th><th>Fruitful Trees</th></tr></thead>
+<tbody><tr><td>-</td><td>847,666.3</td><td>24,506,006</td><td>19,176,560</td></tr></tbody>
+</table>
+</div>
+
+<div class="table-section">
+<h2>Area Details by Crops</h2>
+<table class="fancy-table">
+<thead><tr><th>Crops</th><th>Total Area</th><th>Irrigated Area</th><th>Rainfed Area</th></tr></thead>
+<tbody>
+<tr><td>Fruit Trees</td><td>847,666.2</td><td>467,052.3</td><td>380,613.8</td></tr>
+<tr><td>Field Crops</td><td>941,796.2</td><td>102,015.6</td><td>839,780.5</td></tr>
+<tr><td>Vegetables</td><td>370,612.6</td><td>343,324.5</td><td>27,288.0</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="charts-section">
+<canvas id="treeChart" width="400" height="250"></canvas>
+<canvas id="areaChart" width="400" height="250"></canvas>
+<canvas id="irrigationChart" width="400" height="250"></canvas>
+</div>
+</div>
+
+<!-- Footer Bar -->
+<div class="footer-bar">
+  <!--Home-->
+  <a href="index.html" onclick="event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'});">Home</a>
+
+  <!--About-->
+  <a href="#footer-section">About</a>
+
+  <!--Feedback-->
+  <a href="feedback.html" class="feedback-btn">Feedback</a>
+
+  <!--الثيم -->
+  <button id="footer-theme-toggle" class="footer-theme-btn">🌙</button>
+</div>
+
+
+
+
+<!-- Footer -->
+<footer class="footer" id="footer-section">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo">
+      <h2>GreenJo</h2>
+      <p>Food Security in Jordan</p>
+    </div>
+    <div class="footer-team">
+      <h3>Our Team</h3>
+      <div class="team-cards">
+        <div class="team-card"><p class="name">Nour Aldeen Alzoubi</p></div>
+        <div class="team-card"><p class="name">Aya Adili</p></div>
+        <div class="team-card"><p class="name">Lama Khalid</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 GreenJo | Developed with ❤️ by Our Team</p>
+  </div>
+</footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script/script_statisics.js"></script>
+    <script src="script/secondare.js"></script>
+</body>
+</html>

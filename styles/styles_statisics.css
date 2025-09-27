@@ -1,0 +1,374 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(120deg, #207746, #2d4f3c);
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 140px auto 50px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #2e8b57;
+  font-size: 2.8rem;
+  margin-bottom: 50px;
+}
+
+h2 {
+  font-size: 1.9rem;
+  color: #2e8b57;
+  margin-bottom: 20px;
+  margin-top: 30px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #2e8b57;
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.navbar .logo-img {
+  width: 50px;
+  border-radius: 5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: white;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links li a.current-page {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: #ffd700;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Tables */
+.table-section {
+  overflow-x: auto;
+  margin-bottom: 50px;
+}
+
+.fancy-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.fancy-table th,
+.fancy-table td {
+  padding: 15px 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.fancy-table th {
+  background: linear-gradient(to right, #2e8b57, #299457);
+  color: white;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.fancy-table tbody tr:nth-child(even) {
+  background: #bdd0c5;
+}
+
+.fancy-table tbody tr:hover {
+  background: #2ecc71;
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.selected-row {
+  background: #299457 !important;
+  font-weight: bold;
+}
+
+/* Charts */
+.charts-section {
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+}
+
+canvas {
+  background: #f5f5f5;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer Bar */
+.footer-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #2e8b57;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 12px 0;
+  z-index: 100;
+}
+
+.footer-bar a,
+.footer-theme-btn {
+  color: white;
+  font-weight: 500;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.footer-bar a:hover,
+.footer-theme-btn:hover {
+  background-color: #27ae60;
+  color: #fff;
+  border-color: #27ae60;
+}
+
+/* Footer */
+.footer {
+  background: #1c1c1c;
+  color: #fff;
+  padding: 60px 20px 20px;
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo img {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  color: #2ecc71;
+  font-size: 24px;
+}
+
+.footer-logo p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+.footer-team h3 {
+  color: #2ecc71;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.team-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.team-card {
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  flex: 1 1 180px;
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  background: #333;
+}
+
+.team-card .name {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #ffd700;
+}
+
+.team-details {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+  text-align: center;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #2e8b57;
+    gap: 20px;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .nav-links.nav-active {
+    display: flex;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .team-cards {
+    flex-direction: column;
+  }
+
+  .charts-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-bar {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: #2ecc71;
+}
+
+body.dark-mode .footer-bar {
+  background-color: #2e8b57;
+}
+
+body.dark-mode .footer-bar a,
+body.dark-mode .footer-theme-btn {
+  color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+body.dark-mode .table-section,
+body.dark-mode .charts-section {
+  background-color: #1e1e1e;
+  color: #2ecc71;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .fancy-table th,
+body.dark-mode .fancy-table td {
+  color: #2ecc71;
+}
+
+body.dark-mode .fancy-table tbody tr:nth-child(even) {
+  background: #2a2a2a;
+}
+
+body.dark-mode .fancy-table tbody tr:hover {
+  background: #444;
+}
+
+body.dark-mode .card h3,
+body.dark-mode .card p,
+body.dark-mode .card a.btn-card {
+  color: #2ecc71;
+}

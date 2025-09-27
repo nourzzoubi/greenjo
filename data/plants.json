@@ -1,0 +1,53 @@
+{
+  "plants": [
+    {
+      "name": "Olive",
+      "type": "Tree",
+      "region": ["Irbid", "Ajloun", "Jerash", "Balqa"],
+      "description": "Olive trees are traditional in Jordan and produce olives and olive oil, important for both diet and economy.",
+      "uses": ["Food", "Oil", "Medicinal"]
+    },
+    {
+      "name": "Fig",
+      "type": "Tree",
+      "region": ["Madaba", "Karak", "Mafraq"],
+      "description": "Fig trees are widely cultivated for their sweet fruits and are adapted to Jordan’s climate.",
+      "uses": ["Food", "Preserves"]
+    },
+    {
+      "name": "Grapevine",
+      "type": "Vine",
+      "region": ["Irbid", "Jerash", "Amman"],
+      "description": "Grapevines are grown for table grapes and wine production in some areas.",
+      "uses": ["Food", "Beverage"]
+    },
+    {
+      "name": "Tomato",
+      "type": "Vegetable",
+      "region": ["Jordan Valley", "Irbid", "Ajloun"],
+      "description": "Tomatoes are an important vegetable crop, grown both in open fields and greenhouses.",
+      "uses": ["Food", "Cooking"]
+    },
+    {
+      "name": "Potato",
+      "type": "Vegetable",
+      "region": ["Irbid", "Ajloun", "Jordan Valley"],
+      "description": "Potatoes are widely grown in northern Jordan, serving as a staple food.",
+      "uses": ["Food", "Industrial"]
+    },
+    {
+      "name": "Rosemary",
+      "type": "Herb",
+      "region": ["Amman", "Ajloun", "Balqa"],
+      "description": "Rosemary is a popular herb used for culinary and medicinal purposes.",
+      "uses": ["Culinary", "Medicinal", "Aromatic"]
+    },
+    {
+      "name": "Thyme",
+      "type": "Herb",
+      "region": ["Northern Highlands", "Ajloun"],
+      "description": "Thyme is widely used in Jordanian cuisine and traditional medicine.",
+      "uses": ["Culinary", "Medicinal"]
+    }
+  ]
+}

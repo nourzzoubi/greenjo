@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <!--website responsive on mobile-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Project name-->
+  <title>GreenJo</title>
+  <!--Icon Project // Logo designed using AI-->
+  <link rel="icon" href="assets/images/ChatGPT Image Sep 25, 2025, 11_51_23 AM.png" />
+  <!--An external secondary CSS file-->
+  <link rel="stylesheet" href="styles/secondaryStyle.css">
+  <!--font Awesome Library-->
+  <link rel="stylesheet" href="styles/all.min.css">
+  <!-- Main external CSS file to style-->
+  <link rel="stylesheet" href="styles/styles_vf.css" />
+
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo" class="logo-img">
+      <span>GreenJo</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="statistics.html">Statistics</a></li>
+      <li><a href="irrigation.html">Irrigation</a></li>
+      <li><a href="crops.html">Crops</a></li>
+      <li><a href="plants.html">Plants</a></li>
+      <li><a href="vf.html" class="current-page">Vertical Farming</a></li>
+      <li><a href="pd.html">Plant Diseases</a></li>
+    </ul>
+    <div class="burger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+  <!-- ضع هذا مباشرة بعد <body> أو داخل الـ header -->
+  <div id="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Vertical Farming</h1>
+      <p>Innovative vertical agriculture for maximum yield and minimal water use.</p>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="info-section">
+    <div class="container">
+      <h2>What is Vertical Farming?</h2>
+      <p>
+        Vertical farming is a modern agricultural technique that uses stacked layers to maximize space and increase
+        productivity.
+        It relies on precise environmental control, including light, temperature, and humidity, to grow crops
+        efficiently indoors.
+      </p>
+
+      <div class="cards-container">
+        <div class="card">
+          <img src="assets/images/20f01b2cc8ffea4732382f7cc4eb5a5e (1).jpg" alt="Hydroponics System">
+          <h3>Hydroponics</h3>
+          <p>Growing plants without soil, using nutrient-rich water solutions for optimal growth.</p>
+        </div>
+        <div class="card">
+          <img src="assets/images/1e5bea3a608c48b2a7f08cbdfe04b762.jpg" alt="LED Lighting">
+          <h3>LED Lighting</h3>
+          <p>Artificial LED lights stimulate plant growth efficiently and consistently.</p>
+        </div>
+        <div class="card">
+          <img src="assets/images/5862348f8a3274ae91826b758f6f9708.jpg" alt="Indoor Vertical Farming">
+          <h3>Complete Environmental Control</h3>
+          <p>Control temperature, humidity, and lighting to maximize crop yield and quality.</p>
+        </div>
+      </div>
+
+      <h2>Advantages of Vertical Farming</h2>
+      <ul class="features">
+        <li>Higher productivity compared to traditional farming.</li>
+        <li>Water savings up to 90%.</li>
+        <li>Reduces dependency on arable land.</li>
+        <li>Enables year-round crop production.</li>
+        <li>Full environmental control minimizes pests and diseases.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer Bar -->
+  <div class="footer-bar">
+    <!--Home-->
+    <a href="index.html" onclick="event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'});">Home</a>
+
+    <!--Abou-->
+    <a href="#footer-section">About</a>
+
+    <!--Feedback-->
+    <a href="feedback.html" class="feedback-btn">Feedback</a>
+
+    <!--الثيم -->
+    <button id="footer-theme-toggle" class="footer-theme-btn">🌙</button>
+  </div>
+
+
+
+  <!-- Footer -->
+  <footer class="footer" id="footer-section">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo">
+        <h2>GreenJo</h2>
+        <p>Food Security in Jordan</p>
+      </div>
+      <div class="footer-team">
+        <h3>Our Team</h3>
+        <div class="team-cards">
+          <div class="team-card">
+            <p class="name">Nour Aldeen Alzoubi</p>
+          </div>
+          <div class="team-card">
+            <p class="name">Aya Adili</p>
+          </div>
+          <div class="team-card">
+            <p class="name">Lama Khalid</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 GreenJo | Developed with ❤️ by Our Team</p>
+    </div>
+  </footer>
+
+
+
+  <script src="script/script_vf.js"></script>
+  <script src="script/secondare.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <!--website responsive on mobile-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--Project name-->
+  <title>GreenJo</title>
+  <!--Icon Project // Logo designed using AI-->
+  <link rel="icon" href="assets/images/ChatGPT Image Sep 25, 2025, 11_51_23 AM.png" />
+  <!--An external secondary CSS file-->
+  <link rel="stylesheet" href="styles/secondaryStyle.css">
+  <!--font Awesome Library-->
+  <link rel="stylesheet" href="styles/all.min.css">
+<!-- Main external CSS file to style-->
+<link rel="stylesheet" href="styles/styles_Crops.css" />
+
+
+</head>
+<body>
+   <header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo" class="logo-img">
+            <span>GreenJo</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="statistics.html" class="nav-link">Statistics</a></li>
+            <li><a href="irrigation.html" class="nav-link">Irrigation</a></li>
+            <li><a href="crops.html" class="nav-link">Crops</a></li>
+            <li><a href="plants.html" class="nav-link">Plants</a></li>
+            <li><a href="vf.html" class="nav-link">Vertical Farming</a></li>
+            <li><a href="pd.html" class="nav-link">Plant Diseases</a></li>
+        </ul>
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+</header>
+
+
+<!-- Main Content -->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenJo - Crops</title>
+  <!-- Font Awesome for search icon -->
+  <link rel="stylesheet" href="styles/all.min.css">
+  <link rel="stylesheet" href="styles/styles_Crops.css">
+</head>
+<body>
+
+  <main class="crops-container">
+    <h1 class="page-title">Agricultural Crops in Jordan</h1>
+    <p class="page-desc">
+      Jordan’s agriculture is diverse and resilient. Below are the main types of crops grown, 
+      their areas, and their importance in the agricultural sector.
+    </p>
+
+    <!-- Search + Filter -->
+    <div class="search-filter-container">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search crops by name or examples...">
+      </div>
+      <div class="filter-box">
+        <select id="filterSelect">
+          <option value="all">All Types</option>
+          <option value="Field Crops">Field Crops</option>
+          <option value="Vegetables">Vegetables</option>
+          <option value="Fruit Trees">Fruit Trees</option>
+          <option value="Hydroponics">Hydroponics</option>
+          <option value="Desert Farming">Desert Farming</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Cards Grid -->
+    <section id="crops-list" class="crops-list"></section>
+
+    <!-- Table for quick overview -->
+    <section class="table-section">
+      <h2>Quick Overview</h2>
+      <table id="crops-table">
+        <thead>
+          <tr>
+            <th>Crop Type</th>
+            <th>Area</th>
+            <th>Unit</th>
+            <th>Examples</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filled by JS -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+
+<!-- Footer Bar -->
+<div class="footer-bar">
+  <!--Home-->
+  <a href="index.html" onclick="event.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'});">Home</a>
+
+  <!--About-->
+  <a href="#footer-section">About</a>
+
+  <!--Feedback-->
+  <a href="feedback.html" class="feedback-btn">Feedback</a>
+
+  <!--الثيم-->
+  <button id="footer-theme-toggle" class="footer-theme-btn">🌙</button>
+</div>
+
+
+<!-- Footer -->
+<footer class="footer" id="footer-section">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo">
+      <h2>GreenJo</h2>
+      <p>Food Security in Jordan</p>
+    </div>
+    <div class="footer-team">
+      <h3>Our Team</h3>
+      <div class="team-cards">
+        <div class="team-card"><p class="name">Nour Aldeen Alzoubi</p></div>
+        <div class="team-card"><p class="name">Aya Adili</p></div>
+        <div class="team-card"><p class="name">Lama Khalid</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 GreenJo | Developed with ❤️ by Our Team</p>
+  </div>
+</footer>
+
+
+
+    <script src="script/script_Crops.js"></script>
+    <script src="script/secondare.js"></script>
+</body>
+</html>

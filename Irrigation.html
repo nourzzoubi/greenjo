@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenJo - Irrigation</title>
+    <link rel="icon" href="assets/images/ChatGPT Image Sep 25, 2025, 11_51_23 AM.png" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/styles_Irrigation.css">
+    <link rel="stylesheet" href="styles/all.min.css">
+</head>
+
+<body>
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/icons/ChatGPT Image Sep 25, 2025, 11_51_23 AM (1).png" alt="GreenJo Logo" class="logo-img">
+            <span>GreenJo</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="irrigation.html" class="current-page">Irrigation</a></li>
+            <li><a href="crops.html">Crops</a></li>
+            <li><a href="plants.html">Plants</a></li>
+            <li><a href="vf.html">Vertical Farming</a></li>
+            <li><a href="pd.html">Plant Diseases</a></li>
+        </ul>
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Jordan’s Diverse Agriculture</h1>
+        <p>
+            Jordan’s agriculture thrives with a variety of crops including field crops, vegetables, fruit trees, and hydroponics.
+            Advanced irrigation techniques and innovative solutions like hydroponics and desert greening help conserve water and boost yields.
+        </p>
+    </div>
+    <div class="hero-image">
+        <img src="assets/images/Harvesting Dates - Jordan.jpeg" alt="Jordan Agriculture">
+    </div>
+</section>
+
+<!-- Irrigation Methods -->
+<section class="irrigation-section">
+    <h2>Irrigation Methods</h2>
+    <div class="irrigation-masonry">
+        <div class="irrigation-card" data-title="Drip Irrigation" data-text="Delivers water directly to the roots, saving water and reducing evaporation." data-img="/assets/images/e9b9dad3adb8fe19c061ac3ecbb72f25.jpg"></div>
+        <div class="irrigation-card" data-title="Sprinkler Irrigation" data-text="Water is sprayed over crops like rainfall. Suitable for moderate water supply areas." data-img="assets/images/ab0a28b4c52f42c89aab58ccda568af0.jpg"></div>
+        <div class="irrigation-card" data-title="Surface Irrigation" data-text="Water flows over the soil surface. Traditional but less efficient." data-img="/assets/images/35e2d5a421b826b42462f02e2e750feb.jpg"></div>
+        <div class="irrigation-card" data-title="Hydroponics" data-text="Soilless cultivation using nutrient solutions, ideal for urban farming." data-img="assets/images/16cdadb4ce0a4009f878104181f0ddde.jpg"></div>
+        <div class="irrigation-card" data-title="Desert Greening" data-text="Cultivation in arid regions using sustainable water-efficient methods." data-img="/assets/images/2b81306d6e51e3445542f53b399cd5a7.jpg"></div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-text">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+    </div>
+</div>
+
+<!-- Footer Bar -->
+<div class="footer-bar">
+    <a href="index.html" onclick="event.preventDefault(); window.scrollTo({top:0,behavior:'smooth'});">Home</a>
+    <a href="#footer-section">About</a>
+    <a href="feedback.html" class="feedback-btn">Feedback</a>
+    <button id="footer-theme-toggle" class="footer-theme-btn">🌙</button>
+</div>
+
+<!-- Footer -->
+<footer class="footer" id="footer-section">
+    <div class="footer-container">
+        <div class="footer-logo">
+            <img src="assets/icons/logo.png" alt="GreenJo Logo">
+            <h2>GreenJo</h2>
+            <p>Food Security in Jordan</p>
+        </div>
+        <div class="footer-team">
+            <h3>Our Team</h3>
+            <div class="team-cards">
+                <div class="team-card"><p class="name">Nour Aldeen Alzoubi</p></div>
+                <div class="team-card"><p class="name">Aya Adili</p></div>
+                <div class="team-card"><p class="name">Lama Khalid</p></div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 GreenJo | Developed with ❤️ by Our Team</p>
+    </div>
+</footer>
+
+<script src="script/script_Irrigation.js"></script>
+</body>
+</html>

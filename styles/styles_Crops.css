@@ -1,0 +1,232 @@
+/* 🌍 General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🌱 Titles */
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.page-desc {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* 🔍 Search + Filter */
+.search-filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.search-box {
+  position: relative;
+  width: 300px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 12px 40px 12px 20px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: #27ae60;
+  box-shadow: 0 0 10px rgba(39, 174, 96, 0.3);
+}
+
+/* Search Icon */
+.search-box::after {
+  content: "\f002";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #27ae60;
+  pointer-events: none;
+  font-size: 1.2rem;
+}
+
+.filter-box select {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-box select:focus {
+  outline: none;
+  border-color: #27ae60;
+  box-shadow: 0 0 8px rgba(39, 174, 96, 0.3);
+}
+
+/* 🃏 Cards Grid */
+.crops-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.crop-card {
+  background: linear-gradient(145deg, #e6f7ee, #fff);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.crop-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  background: linear-gradient(145deg, #d1f2dc, #f1fff5);
+}
+
+.crop-card h3 {
+  font-size: 1.5rem;
+  color: #27ae60;
+  margin-bottom: 10px;
+}
+
+.crop-card p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.crop-card .examples {
+  font-style: italic;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* 📊 Table Section */
+.table-section {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.table-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+#crops-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#crops-table thead {
+  background: #27ae60;
+  color: white;
+}
+
+#crops-table th,
+#crops-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+#crops-table tbody tr:hover {
+  background: #f1f9f3;
+}
+
+/* 🌑 DARK MODE */
+body.dark-mode {
+  background: #121212;
+  color: #2ecc71;
+}
+
+/* Navbar */
+body.dark-mode .navbar {
+  background-color: #2e8b57;
+}
+body.dark-mode .navbar .nav-links a {
+  color: #2ecc71;
+}
+body.dark-mode .navbar .nav-links a:hover {
+  color: #ffd700;
+}
+
+/* Titles, Texts */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode td,
+body.dark-mode th {
+  color: #2ecc71;
+}
+
+/* Inputs */
+body.dark-mode input,
+body.dark-mode select {
+  background: #2a2a2a;
+  color: #2ecc71;
+  border: 1px solid #2ecc71;
+}
+
+/* Cards */
+body.dark-mode .crop-card {
+  background: #1e1e1e;
+  color: #2ecc71;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+body.dark-mode .crop-card:hover {
+  background: #333;
+  transform: translateY(-10px);
+}
+
+/* Table */
+body.dark-mode table {
+  background: #1e1e1e;
+  color: #2ecc71;
+  border: 1px solid #2ecc71;
+}
+body.dark-mode table thead {
+  background: #2e8b57;
+}
+
+/* Footer */
+body.dark-mode .footer,
+body.dark-mode .footer-bar {
+  background: #2e8b57;
+  color: #2ecc71;
+}
+body.dark-mode .footer a,
+body.dark-mode .footer-bar a {
+  color: #2ecc71;
+}

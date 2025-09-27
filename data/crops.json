@@ -1,0 +1,39 @@
+{
+  "crops": [
+    {
+      "name": "Field Crops",
+      "area": 110000,
+      "unit": "hectares",
+      "examples": ["Wheat", "Barley"],
+      "description": "Field crops are the backbone of traditional agriculture in Jordan, providing essential grains for food and livestock."
+    },
+    {
+      "name": "Vegetables",
+      "area": 50000,
+      "unit": "hectares",
+      "examples": ["Tomatoes", "Potatoes", "Cucumbers", "Eggplants"],
+      "description": "Vegetables are widely cultivated in open fields and greenhouses, contributing significantly to local markets and exports."
+    },
+    {
+      "name": "Fruit Trees",
+      "area": 130000,
+      "unit": "hectares",
+      "examples": ["Olives", "Figs", "Grapes"],
+      "description": "Fruit trees, especially olives, are a traditional and cultural staple of Jordan’s agriculture, covering vast areas of farmland."
+    },
+    {
+      "name": "Hydroponics",
+      "area": null,
+      "unit": "data limited",
+      "examples": ["Lettuce", "Herbs"],
+      "description": "Hydroponics is an innovative method of farming that grows crops without soil, using nutrient-rich water solutions."
+    },
+    {
+      "name": "Desert Farming",
+      "area": null,
+      "unit": "emerging",
+      "examples": ["Experimental crops"],
+      "description": "Desert farming techniques are being developed in arid regions to utilize limited water resources efficiently."
+    }
+  ]
+}
